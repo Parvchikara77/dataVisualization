@@ -48,7 +48,9 @@ def update_graph(selected_species):
     )
 
     return fig
-
+    
+server = app.server
 # Step 5: Run the server
 if __name__ == "__main__":
     app.run(debug=True)
+
